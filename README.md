@@ -49,6 +49,20 @@ Glance Spin is the core of the holder ecosystem, not a side extra. Play. Earn Lo
 - **Stake** — coming soon, not live yet.
 - **Partners** — brands and projects can build campaigns and sponsored missions with Overlook: https://overlook.loc.cc/partners. No partner is claimed before both sides confirm it.
 
+## Contracts
+
+All contracts are on BNB Smart Chain (chain 56). Always check the address
+character by character before sending anything — the official addresses are
+only the ones below and on https://overlook.loc.cc/whitepaper
+
+| Contract | Address | Verification |
+| --- | --- | --- |
+| Overlook NFT (Look #1–#3333) | [`0x5efe72552129c36bec045622f63092e62de8b83f`](https://bscscan.com/address/0x5efe72552129c36bec045622f63092e62de8b83f) | Implementation [`0x09a26fc8fcef18192e267d7a6da9dfb4be81dd6a`](https://repo.sourcify.dev/56/0x09a26fc8fcef18192e267d7a6da9dfb4be81dd6a) verified on Sourcify; the proxy itself is not Sourcify-verified |
+| OverlookShop (Glance Spin shop) | [`0x756665090768ea70002219179e02842142c7b5cf`](https://bscscan.com/address/0x756665090768ea70002219179e02842142c7b5cf) | [Exact match on Sourcify](https://repo.sourcify.dev/56/0x756665090768ea70002219179e02842142c7b5cf) |
+| Overlook Marketplace | [`0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3`](https://bscscan.com/address/0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3) | [Exact match on Sourcify](https://repo.sourcify.dev/56/0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3) |
+
+Minting happens on OpenSea: https://opensea.io/collection/overlook-32532464
+
 ## Security
 
 Game results, Looks Points, quest claims and purchases are all decided and validated on the server — the client never sets a balance or a reward. Claims and credits are atomic and idempotent, so duplicate or parallel requests cannot double-credit. The API is rate-limited, sessions are wallet-signature based, NFT ownership is checked on-chain, and an owner-only admin dashboard monitors player activity, Looks Points circulation, shop purchases and security events. No admin action can silently edit a player balance.
@@ -62,4 +76,9 @@ Game results, Looks Points, quest claims and purchases are all decided and valid
 
 ## Contact
 
-rzxann@gmail.com
+- Email: [rzxann@gmail.com](mailto:rzxann@gmail.com)
+- Telegram: https://t.me/overlooknft
+- Telegram Bot: https://t.me/overlooknft_bot — opens Play, Marketplace,
+  Ecosystem and Docs inside Telegram
+- X: [@xenon_d62](https://x.com/xenon_d62)
+- Website: https://overlook.loc.cc

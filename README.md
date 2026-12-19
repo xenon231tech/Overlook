@@ -13,6 +13,7 @@ Holding a Look is the entry point to the Overlook ecosystem: Glance Spin, collec
 - Partners: https://overlook.loc.cc/partners
 - Status: https://overlook.loc.cc/status
 - Whitepaper: https://overlook.loc.cc/whitepaper
+- Docs: https://overlook.loc.cc/docs
 - OpenSea: https://opensea.io/collection/overlook-32532464
 - X: https://x.com/xenon_d62
 - Telegram: https://t.me/overlooknft

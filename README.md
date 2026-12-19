@@ -17,6 +17,7 @@ Holding a Look is the entry point to the Overlook ecosystem: Glance Spin, collec
 - OpenSea: https://opensea.io/collection/overlook-32532464
 - X: https://x.com/xenon_d62
 - Telegram: https://t.me/overlooknft
+- Telegram Bot: https://t.me/overlooknft_bot (opens Play, Marketplace, Ecosystem and Docs inside Telegram)
 
 ## The collection
 

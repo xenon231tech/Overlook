@@ -2,12 +2,13 @@
 
 3,333 Looks on BNB Chain. Every portrait shares one locked pose — back turned, head over the shoulder, one last glance back at you. Only the traits change.
 
-Holding a Look is the entry point to the Overlook ecosystem: Glance Spin, collectible cards, Points, quests, a shop and a leaderboard, all built around the collection.
+Holding a Look is the entry point to the Overlook ecosystem: Glance Spin, collectible cards, Points, quests, a shop, a marketplace and a leaderboard, all built around the collection.
 
 ## Links
 
 - Website: https://overlook.loc.cc
 - Glance Spin: https://overlook.loc.cc/play
+- Marketplace: https://overlook.loc.cc/market
 - Whitepaper: https://overlook.loc.cc/whitepaper
 - OpenSea: https://opensea.io/collection/overlook-32532464
 - X: https://x.com/xenon_d62
@@ -39,6 +40,7 @@ Glance Spin is the core of the holder ecosystem, not a side extra. Play. Earn Po
 - **Progression** — player levels, XP, achievement badges, collection progress and a live leaderboard (season, monthly, weekly and all time) at https://overlook.loc.cc/play
 - **Your Looks** — held Looks are verified on-chain in your profile, with the daily spin allowance broken down per Look.
 - **Airdrop** — Points matter. No token or claim is live yet; nothing is promised on amount or timing.
+- **Marketplace** — buy and sell official Looks at https://overlook.loc.cc/market. Non-custodial: a listed Look stays in the seller's wallet until it sells. Sellers pick the payment currency — BNB, USDT, USDC, BTCB, ETH, XRP, SOL, DOGE, ADA or CAKE — and keep 95% of the sale price, paid automatically in the same transaction (2% marketplace fee + 3% creator royalty). Contract: `0x91a09A50931AD23d3A36041D1008e3E972E1B5bB`, verified exact match on Sourcify.
 - **Stake** — coming soon, not live yet.
 
 ## Security

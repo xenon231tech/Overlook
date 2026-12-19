@@ -9,6 +9,7 @@ Holding a Look is the entry point to the Overlook ecosystem: Glance Spin, collec
 - Website: https://overlook.loc.cc
 - Glance Spin: https://overlook.loc.cc/play
 - Marketplace: https://overlook.loc.cc/market
+- Ecosystem: https://overlook.loc.cc/ecosystem
 - Partners: https://overlook.loc.cc/partners
 - Status: https://overlook.loc.cc/status
 - Whitepaper: https://overlook.loc.cc/whitepaper

@@ -2,7 +2,7 @@
 
 3,333 Looks on BNB Chain. Every portrait shares one locked pose — back turned, head over the shoulder, one last glance back at you. Only the traits change.
 
-Holding a Look is the entry point to the Overlook ecosystem: Glance Spin, collectible cards, points, a shop and a leaderboard, all built around the collection.
+Holding a Look is the entry point to the Overlook ecosystem: Glance Spin, collectible cards, Points, quests, a shop and a leaderboard, all built around the collection.
 
 ## Links
 
@@ -25,18 +25,25 @@ Each Look is built from 8 trait slots — hair style, hair color, eyes, expressi
 
 Every portrait was checked one by one before reveal. The pose never changes; if a trait combination looked wrong, it was redone.
 
+Minting happens on OpenSea. The website links straight there — there is no minting on the website itself.
+
 ## The ecosystem
 
-Glance Spin is the core of the holder ecosystem, not a side extra:
+Glance Spin is the core of the holder ecosystem, not a side extra. Play. Earn Points. Stake Looks (coming soon).
 
-- **Spins** — 1 Look = 10 spins/day. More Looks, more spins.
-- **Cards** — spins drop collectible cards, from common pulls to limited ones.
-- **Points** — cards and daily play earn points that feed the leaderboard.
-- **Shop** — points can be exchanged for extra spins; extra spins can also be bought with BNB through the OverlookShop contract: `0x756665090768ea70002219179e02842142c7b5cf`
-- **Leaderboard & profile** — live stats, player profiles and rankings at https://overlook.loc.cc/play
-- **Missions & seasons** — daily missions and seasonal play keep holders coming back.
+- **Spins** — 1 Look = 5 spins/day. More Looks, more spins. VIP Pass doubles the daily allowance. Non-holders get 3 free spins total to try the game, then need a Look or a shop pack to keep playing.
+- **Cards** — spins drop collectible cards, from common pulls to limited and foil ones, with combo streaks for back-to-back good pulls.
+- **Points** — cards, quests and daily play earn Points. Every balance change is recorded in a server-side ledger, and players can see their own Points history in their profile.
+- **Quest** — daily missions, a daily reward with login streak, Daily Lucky Wheel and Bonus Wheel, each with clear progress, status and a daily reset countdown. Claims are validated server-side and can only be claimed once.
+- **Shop** — Points can be exchanged for extra spins (holders), and spin packs, boosts, a Starter Pack and VIP Pass can be bought with BNB through the OverlookShop contract: `0x756665090768ea70002219179e02842142c7b5cf`. Purchases are verified on-chain before anything is credited, exactly once.
+- **Progression** — player levels, XP, achievement badges, collection progress and a live leaderboard (season, monthly, weekly and all time) at https://overlook.loc.cc/play
+- **Your Looks** — held Looks are verified on-chain in your profile, with the daily spin allowance broken down per Look.
+- **Airdrop** — Points matter. No token or claim is live yet; nothing is promised on amount or timing.
+- **Stake** — coming soon, not live yet.
 
-Minting is open on OpenSea and directly from the website. Holding a Look is what unlocks the daily spins — the collection and the ecosystem are designed to be used together.
+## Security
+
+Game results, Points, quest claims and purchases are all decided and validated on the server — the client never sets a balance or a reward. Claims and credits are atomic and idempotent, so duplicate or parallel requests cannot double-credit. The API is rate-limited, sessions are wallet-signature based, NFT ownership is checked on-chain, and an owner-only admin dashboard monitors player activity, Points circulation, shop purchases and security events. No admin action can silently edit a player balance.
 
 ## Team
 

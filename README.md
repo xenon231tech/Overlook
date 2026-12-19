@@ -40,7 +40,7 @@ Glance Spin is the core of the holder ecosystem, not a side extra. Play. Earn Po
 - **Progression** — player levels, XP, achievement badges, collection progress and a live leaderboard (season, monthly, weekly and all time) at https://overlook.loc.cc/play
 - **Your Looks** — held Looks are verified on-chain in your profile, with the daily spin allowance broken down per Look.
 - **Airdrop** — Points matter. No token or claim is live yet; nothing is promised on amount or timing.
-- **Marketplace** — buy and sell official Looks at https://overlook.loc.cc/market. Non-custodial: a listed Look stays in the seller's wallet until it sells. Sellers pick the payment currency — BNB, USDT, USDC, BTCB, ETH, XRP, SOL, DOGE, ADA or CAKE — and keep 95% of the sale price, paid automatically in the same transaction (2% marketplace fee + 3% creator royalty). Contract: `0x91a09A50931AD23d3A36041D1008e3E972E1B5bB`, verified exact match on Sourcify.
+- **Marketplace** — buy and sell official Looks at https://overlook.loc.cc/market. Non-custodial: a listed Look stays in the seller's wallet until it sells. Listing is gasless — after a one-time marketplace approval, sellers list with a free EIP-712 signature and pay no gas (cancelling is also a free signature); the buyer settles on-chain. Sellers pick the payment currency — BNB, USDT, USDC, BTCB, ETH, XRP, SOL, DOGE, ADA or CAKE — and keep 95% of the sale price, paid automatically in the same transaction (2% marketplace fee + 3% creator royalty). Contract: `0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3`, verified exact match on Sourcify.
 - **Stake** — coming soon, not live yet.
 
 ## Security

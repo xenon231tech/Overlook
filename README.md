@@ -38,7 +38,7 @@ Minting happens on OpenSea. The website links straight there — there is no min
 Glance Spin is the core of the holder ecosystem, not a side extra. Play. Earn Looks Points. Stake Looks (coming soon).
 
 - **Spins** — 1 Look = 5 spins/day. More Looks, more spins. VIP Pass doubles the daily allowance. Non-holders get 3 free spins total to try the game, then need a Look or a shop pack to keep playing.
-- **Cards** — spins drop collectible cards, from common pulls to limited and foil ones, with combo streaks for back-to-back good pulls.
+- **Cards** — spins drop collectible cards, from common pulls to limited and foil ones, with combo streaks for back-to-back good pulls. Every spin also rolls server-side for one special reward card, and the three are mutually exclusive: a bonus spin card (2%, +1 spin), a boost card (1%, 2x Looks Points for your next 3 spins, capped at 10), or a mystery card (1% — 50% chance of +500 Looks Points, 30% chance of +2 spins, 20% chance of a boost card).
 - **Looks Points** — cards, quests and daily play earn Looks Points. Every balance change is recorded in a server-side ledger, and players can see their own Looks Points history in their profile.
 - **Quest** — daily missions, a daily reward with login streak, Daily Lucky Wheel and Bonus Wheel, each with clear progress, status and a daily reset countdown. Claims are validated server-side and can only be claimed once.
 - **Shop** — Looks Points can be exchanged for extra spins (holders), and spin packs, boosts, a Starter Pack and VIP Pass can be bought with BNB through the OverlookShop contract: `0x756665090768ea70002219179e02842142c7b5cf`. Purchases are verified on-chain before anything is credited, exactly once.

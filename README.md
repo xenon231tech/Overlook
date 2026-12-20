@@ -17,6 +17,7 @@ Holding a Look is the entry point to the Overlook ecosystem: Glance Spin, collec
 - OpenSea: https://opensea.io/collection/overlook-32532464
 - X: https://x.com/xenon_d62
 - Telegram: https://t.me/overlooknft
+- Stake: https://overlook.loc.cc/stake
 - Telegram Bot: https://t.me/overlooknft_bot (opens Play, Marketplace, Ecosystem and Docs inside Telegram)
 
 ## The collection
@@ -35,7 +36,7 @@ Minting happens on OpenSea. The website links straight there — there is no min
 
 ## The ecosystem
 
-Glance Spin is the core of the holder ecosystem, not a side extra. Play. Earn Looks Points. Stake Looks (coming soon).
+Glance Spin is the core of the holder ecosystem, not a side extra. Play. Earn Looks Points. Stake Looks.
 
 - **Spins** — 1 Look = 5 spins/day. More Looks, more spins. VIP Pass doubles the daily allowance. Non-holders get 3 free spins total to try the game, then need a Look or a shop pack to keep playing.
 - **Cards** — spins drop collectible cards, from common pulls to limited and foil ones, with combo streaks for back-to-back good pulls. Every spin also rolls server-side for one special reward card, and the three are mutually exclusive: a bonus spin card (2%, +1 spin), a boost card (1%, 2x Looks Points for your next 3 spins, capped at 10), or a mystery card (1% — 50% chance of +500 Looks Points, 30% chance of +2 spins, 20% chance of a boost card).
@@ -46,7 +47,7 @@ Glance Spin is the core of the holder ecosystem, not a side extra. Play. Earn Lo
 - **Your Looks** — held Looks are verified on-chain in your profile, with the daily spin allowance broken down per Look.
 - **Airdrop** — Looks Points matter. No token or claim is live yet; nothing is promised on amount or timing.
 - **Marketplace** — buy and sell official Looks at https://overlook.loc.cc/market. Non-custodial: a listed Look stays in the seller's wallet until it sells. Listing is gasless — after a one-time marketplace approval, sellers list with a free EIP-712 signature and pay no gas — several Looks can be listed in one flow at one price (cancelling is also a free signature); the buyer settles on-chain. Sellers pick the payment currency — BNB, USDT, USDC, BTCB, ETH, XRP, SOL, DOGE, ADA or CAKE — and keep 95% of the sale price, paid automatically in the same transaction (2% marketplace fee + 3% creator royalty). Contract: `0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3`, verified exact match on Sourcify.
-- **Stake** — coming soon, not live yet.
+- **Stake** — soft staking trial is live at https://overlook.loc.cc/stake. No staking contract, no lock-up and no gas: your Look stays in your own wallet the whole time, and it still gives 5 spins/day. Pick a pool per Look — 7 days Starter (75 Looks Points/day, 525 total), 30 days Advanced (100/day, 3,000 total), 60 days Elite (130/day, 7,800 total) or 90 days Legend (175/day, 15,750 total) — from a first-season budget of 1,000,000 Looks Points. Claim accrued Looks Points any time for each full day. Unstaking early is allowed: what has accrued is claimed for you and the remaining days are forfeited. Selling or transferring a staked Look cancels its stake and any unclaimed Looks Points are forfeited, and a Look listed on the Marketplace cannot be staked.
 - **Partners** — brands and projects can build campaigns and sponsored missions with Overlook: https://overlook.loc.cc/partners. No partner is claimed before both sides confirm it.
 
 ## Contracts

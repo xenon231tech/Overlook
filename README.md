@@ -32,7 +32,7 @@ Each Look is built from 8 trait slots — hair style, hair color, eyes, expressi
 
 Every portrait was checked one by one before reveal. The pose never changes; if a trait combination looked wrong, it was redone.
 
-Minting happens on OpenSea. The website links straight there — there is no minting on the website itself.
+Minting happens on OpenSea. The website links straight there — there is no minting on the website itself. The OpenSea collection banner is a still image — the yellow eye and OVERLOOK on BNB yellow — on both desktop and mobile, with no animation.
 
 ## The ecosystem
 
@@ -47,7 +47,7 @@ Glance Spin is the core of the holder ecosystem, not a side extra. Play. Earn Lo
 - **Your Looks** — held Looks are verified on-chain in your profile, with the daily spin allowance broken down per Look.
 - **Airdrop** — Looks Points matter. No token or claim is live yet; nothing is promised on amount or timing.
 - **Marketplace** — buy and sell official Looks at https://overlook.loc.cc/market. Non-custodial: a listed Look stays in the seller's wallet until it sells. Listing is gasless — after a one-time marketplace approval, sellers list with a free EIP-712 signature and pay no gas — several Looks can be listed in one flow at one price (cancelling is also a free signature); the buyer settles on-chain. Sellers pick the payment currency — BNB, USDT, USDC, BTCB, ETH, XRP, SOL, DOGE, ADA or CAKE — and keep 95% of the sale price, paid automatically in the same transaction (2% marketplace fee + 3% creator royalty). Contract: `0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3`, verified exact match on Sourcify.
-- **Stake** — soft staking trial is live at https://overlook.loc.cc/stake. No staking contract, no lock-up and no gas: your Look stays in your own wallet the whole time, and it still gives 5 spins/day. Pick a pool per Look — 7 days Starter (75 Looks Points/day, 525 total), 30 days Advanced (100/day, 3,000 total), 60 days Elite (130/day, 7,800 total) or 90 days Legend (175/day, 15,750 total) — from a first-season budget of 1,000,000 Looks Points. Claim accrued Looks Points any time for each full day. Unstaking early is allowed: what has accrued is claimed for you and the remaining days are forfeited. Selling or transferring a staked Look cancels its stake and any unclaimed Looks Points are forfeited, and a Look listed on the Marketplace cannot be staked.
+- **Stake** — escrow staking is live and the pools are active at https://overlook.loc.cc/stake. Staking transfers your Look into the OverlookStaking contract `0x614612cdEd4964cb4d3f63c2c8655b173e39De5F`, where it stays locked until its unlock time: there is no early unstake, and an escrowed Look cannot be sold or transferred. The depositor stays the beneficiary, so each escrowed Look still gives its beneficiary 5 spins/day in Glance Spin. Pick a pool per Look — 7 days Starter (75 Looks Points/day, 525 total), 30 days Advanced (100/day, 3,000 total), 60 days Elite (130/day, 7,800 total) or 90 days Legend (175/day, 15,750 total) — from a Season 1 budget of 10,000,000 Looks Points, reserved up front when you stake. Claim accrued Looks Points any time for each full day; after unlock, unstaking returns the NFT and auto-claims whatever remains. A Look listed on the Marketplace cannot be staked. Positions from the earlier soft-staking trial remain as legacy stakes that can still be claimed and unstaked; new stakes are escrow only.
 - **Partners** — brands and projects can build campaigns and sponsored missions with Overlook: https://overlook.loc.cc/partners. No partner is claimed before both sides confirm it.
 
 ## Contracts
@@ -61,6 +61,7 @@ only the ones below and on https://overlook.loc.cc/whitepaper
 | Overlook NFT (Look #1–#3333) | [`0x5efe72552129c36bec045622f63092e62de8b83f`](https://bscscan.com/address/0x5efe72552129c36bec045622f63092e62de8b83f) | Implementation [`0x09a26fc8fcef18192e267d7a6da9dfb4be81dd6a`](https://repo.sourcify.dev/56/0x09a26fc8fcef18192e267d7a6da9dfb4be81dd6a) verified on Sourcify; the proxy itself is not Sourcify-verified |
 | OverlookShop (Glance Spin shop) | [`0x756665090768ea70002219179e02842142c7b5cf`](https://bscscan.com/address/0x756665090768ea70002219179e02842142c7b5cf) | [Exact match on Sourcify](https://repo.sourcify.dev/56/0x756665090768ea70002219179e02842142c7b5cf) |
 | Overlook Marketplace | [`0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3`](https://bscscan.com/address/0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3) | [Exact match on Sourcify](https://repo.sourcify.dev/56/0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3) |
+| OverlookStaking (escrow staking) | [`0x614612cdEd4964cb4d3f63c2c8655b173e39De5F`](https://bscscan.com/address/0x614612cdEd4964cb4d3f63c2c8655b173e39De5F) | [Exact match on Sourcify](https://repo.sourcify.dev/56/0x614612cdEd4964cb4d3f63c2c8655b173e39De5F); source also verified on BscScan |
 
 Minting happens on OpenSea: https://opensea.io/collection/overlook-32532464
 

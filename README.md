@@ -2,12 +2,12 @@
 
 3,333 Looks on BNB Chain. Every portrait shares one locked pose — back turned, head over the shoulder, one last glance back at you. Only the traits change.
 
-Holding a Look is the entry point to the Overlook ecosystem: the GameHub, collectible cards, Looks Points, quests, a shop, a marketplace and a leaderboard, all built around the collection. Glance Spin is the first game live in the GameHub; more games are in development, with no date promised.
+Holding a Look is the entry point to the Overlook ecosystem: Glance Spin, collectible cards, Looks Points, quests, a shop, a marketplace and a leaderboard, all built around the collection.
 
 ## Links
 
 - Website: https://overlook.loc.cc
-- GameHub (Glance Spin): https://overlook.loc.cc/play
+- Glance Spin: https://overlook.loc.cc/play
 - Marketplace: https://overlook.loc.cc/market
 - Ecosystem: https://overlook.loc.cc/ecosystem
 - Partners: https://overlook.loc.cc/partners
@@ -36,7 +36,7 @@ Minting happens on OpenSea. The website links straight there — there is no min
 
 ## The ecosystem
 
-Glance Spin is the first game live in the GameHub and the core of the holder ecosystem, not a side extra. Play. Earn Looks Points. Stake Looks. The next game is in development, with no date promised.
+Glance Spin is the core of the holder ecosystem, not a side extra. Play. Earn Looks Points. Stake Looks.
 
 - **Spins** — 1 Look = 5 spins/day. More Looks, more spins. VIP Pass doubles the daily allowance. Non-holders get 3 free spins total to try the game, then need a Look or a shop pack to keep playing.
 - **Cards** — spins drop collectible cards, from common pulls to limited and foil ones, with combo streaks for back-to-back good pulls. Every spin also rolls server-side for one special reward card, and the three are mutually exclusive: a bonus spin card (2%, +1 spin), a boost card (1%, 2x Looks Points for your next 3 spins, capped at 10), or a mystery card (1% — 50% chance of +150 Looks Points, 30% chance of +2 spins, 20% chance of a boost card).

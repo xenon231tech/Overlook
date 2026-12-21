@@ -14,6 +14,7 @@ Holding a Look is the entry point to the Overlook ecosystem: Glance Spin, collec
 - Status: https://overlook.loc.cc/status
 - Whitepaper: https://overlook.loc.cc/whitepaper
 - Docs: https://overlook.loc.cc/docs
+- Tokenomics: https://overlook.loc.cc/tokenomics
 - OpenSea: https://opensea.io/collection/overlook-32532464
 - X: https://x.com/xenon_d62
 - Telegram: https://t.me/overlooknft
@@ -49,6 +50,10 @@ Glance Spin is the core of the holder ecosystem, not a side extra. Play. Earn Lo
 - **Marketplace** — buy and sell official Looks at https://overlook.loc.cc/market. Non-custodial: a listed Look stays in the seller's wallet until it sells. Listing is gasless — after a one-time marketplace approval, sellers list with a free EIP-712 signature and pay no gas — several Looks can be listed in one flow at one price (cancelling is also a free signature); the buyer settles on-chain. Sellers pick the payment currency — BNB, USDT, USDC, BTCB, ETH, XRP, SOL, DOGE, ADA or CAKE — and keep 95% of the sale price, paid automatically in the same transaction (2% marketplace fee + 3% creator royalty). Contract: `0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3`, verified exact match on Sourcify.
 - **Stake** — escrow staking is live and the pools are active at https://overlook.loc.cc/stake. Staking transfers your Look into the OverlookStaking contract `0x614612cdEd4964cb4d3f63c2c8655b173e39De5F`, where it stays locked until its unlock time: there is no early unstake, and an escrowed Look cannot be sold or transferred. The depositor stays the beneficiary, so each escrowed Look still gives its beneficiary 5 spins/day in Glance Spin. Pick a pool per Look — 7 days Starter (75 Looks Points/day, 525 total), 30 days Advanced (100/day, 3,000 total), 60 days Elite (130/day, 7,800 total) or 90 days Legend (175/day, 15,750 total) — from a Season 1 budget of 10,000,000 Looks Points, reserved up front when you stake. Claim accrued Looks Points any time for each full day; after unlock, unstaking returns the NFT and auto-claims whatever remains. A Look listed on the Marketplace cannot be staked.
 - **Partners** — brands and projects can build campaigns and sponsored missions with Overlook: https://overlook.loc.cc/partners. No partner is claimed before both sides confirm it.
+
+## Tokenomics
+
+The Overlook Tokenomics are published at https://overlook.loc.cc/tokenomics — a fixed supply of 1,000,000,000 tokens with allocation, distribution and vesting tables. Ticker, contract, launch timing and price are To Be Announced; no token is live or available to buy. Looks Points remain the internal Glance Spin points system, with no promised conversion.
 
 ## Contracts
 

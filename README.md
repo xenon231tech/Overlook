@@ -2,12 +2,12 @@
 
 3,333 Looks on BNB Chain. Every portrait shares one locked pose — back turned, head over the shoulder, one last glance back at you. Only the traits change.
 
-Holding a Look is the entry point to the Overlook ecosystem: Glance Spin, collectible cards, Looks Points, quests, a shop, a marketplace and a leaderboard, all built around the collection.
+Holding a Look is the entry point to the Overlook ecosystem: Glance Vault, collectible cards, Looks Points, quests, a shop, a marketplace and a leaderboard, all built around the collection.
 
 ## Links
 
 - Website: https://overlook.loc.cc
-- Glance Spin: https://overlook.loc.cc/play
+- Glance Vault: https://overlook.loc.cc/play
 - Marketplace: https://overlook.loc.cc/market
 - Ecosystem: https://overlook.loc.cc/ecosystem
 - Partners: https://overlook.loc.cc/partners
@@ -37,7 +37,7 @@ Minting happens on OpenSea. The website links straight there — there is no min
 
 ## The ecosystem
 
-Glance Spin is the core of the holder ecosystem, not a side extra. Play. Earn Looks Points. Stake Looks.
+Glance Vault is the core of the holder ecosystem, not a side extra. Play. Earn Looks Points. Stake Looks.
 
 - **Spins** — 1 Look = 5 spins/day. More Looks, more spins. VIP Pass doubles the daily allowance. Non-holders get 3 free spins total to try the game, then need a Look or a shop pack to keep playing.
 - **Cards** — spins drop collectible cards, from common pulls to limited and foil ones, with combo streaks for back-to-back good pulls. Every spin also rolls server-side for one special reward card, and the three are mutually exclusive: a bonus spin card (2%, +1 spin), a boost card (1%, 2x Looks Points for your next 3 spins, capped at 10), or a mystery card (1% — 50% chance of +150 Looks Points, 30% chance of +2 spins, 20% chance of a boost card).
@@ -48,12 +48,12 @@ Glance Spin is the core of the holder ecosystem, not a side extra. Play. Earn Lo
 - **Your Looks** — held Looks are verified on-chain in your profile, with the daily spin allowance broken down per Look.
 - **Airdrop** — Looks Points matter. No token or claim is live yet; nothing is promised on amount or timing.
 - **Marketplace** — buy and sell official Looks at https://overlook.loc.cc/market. Non-custodial: a listed Look stays in the seller's wallet until it sells. Listing is gasless — after a one-time marketplace approval, sellers list with a free EIP-712 signature and pay no gas — several Looks can be listed in one flow at one price (cancelling is also a free signature); the buyer settles on-chain. Sellers pick the payment currency — BNB, USDT, USDC, BTCB, ETH, XRP, SOL, DOGE, ADA or CAKE — and keep 95% of the sale price, paid automatically in the same transaction (2% marketplace fee + 3% creator royalty). Contract: `0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3`, verified exact match on Sourcify.
-- **Stake** — escrow staking is live and the pools are active at https://overlook.loc.cc/stake. Staking transfers your Look into the OverlookStaking contract `0x614612cdEd4964cb4d3f63c2c8655b173e39De5F`, where it stays locked until its unlock time: there is no early unstake, and an escrowed Look cannot be sold or transferred. The depositor stays the beneficiary, so each escrowed Look still gives its beneficiary 5 spins/day in Glance Spin. Pick a pool per Look — 7 days Starter (75 Looks Points/day, 525 total), 30 days Advanced (100/day, 3,000 total), 60 days Elite (130/day, 7,800 total) or 90 days Legend (175/day, 15,750 total) — from a Season 1 budget of 10,000,000 Looks Points, reserved up front when you stake. Claim accrued Looks Points any time for each full day; after unlock, unstaking returns the NFT and auto-claims whatever remains. A Look listed on the Marketplace cannot be staked.
+- **Stake** — escrow staking is live and the pools are active at https://overlook.loc.cc/stake. Staking transfers your Look into the OverlookStaking contract `0x614612cdEd4964cb4d3f63c2c8655b173e39De5F`, where it stays locked until its unlock time: there is no early unstake, and an escrowed Look cannot be sold or transferred. The depositor stays the beneficiary, so each escrowed Look still gives its beneficiary 5 spins/day in Glance Vault. Pick a pool per Look — 7 days Starter (75 Looks Points/day, 525 total), 30 days Advanced (100/day, 3,000 total), 60 days Elite (130/day, 7,800 total) or 90 days Legend (175/day, 15,750 total) — from a Season 1 budget of 10,000,000 Looks Points, reserved up front when you stake. Claim accrued Looks Points any time for each full day; after unlock, unstaking returns the NFT and auto-claims whatever remains. A Look listed on the Marketplace cannot be staked.
 - **Partners** — brands and projects can build campaigns and sponsored missions with Overlook: https://overlook.loc.cc/partners. No partner is claimed before both sides confirm it.
 
 ## Tokenomics
 
-The Overlook Tokenomics are published at https://overlook.loc.cc/tokenomics — a fixed supply of 1,000,000,000 tokens with allocation, distribution and vesting tables. Ticker, contract, launch timing and price are To Be Announced; no token is live or available to buy. Looks Points remain the internal Glance Spin points system, with no promised conversion.
+The Overlook Tokenomics are published at https://overlook.loc.cc/tokenomics — a fixed supply of 1,000,000,000 tokens with allocation, distribution and vesting tables. Ticker, contract, launch timing and price are To Be Announced; no token is live or available to buy. Looks Points remain the internal Glance Vault points system, with no promised conversion.
 
 ## Contracts
 
@@ -64,7 +64,7 @@ only the ones below and on https://overlook.loc.cc/whitepaper
 | Contract | Address | Verification |
 | --- | --- | --- |
 | Overlook NFT (Look #1–#3333) | [`0x5efe72552129c36bec045622f63092e62de8b83f`](https://bscscan.com/address/0x5efe72552129c36bec045622f63092e62de8b83f) | Implementation [`0x09a26fc8fcef18192e267d7a6da9dfb4be81dd6a`](https://repo.sourcify.dev/56/0x09a26fc8fcef18192e267d7a6da9dfb4be81dd6a) verified on Sourcify; the proxy itself is not Sourcify-verified |
-| OverlookShop (Glance Spin shop) | [`0x756665090768ea70002219179e02842142c7b5cf`](https://bscscan.com/address/0x756665090768ea70002219179e02842142c7b5cf) | [Exact match on Sourcify](https://repo.sourcify.dev/56/0x756665090768ea70002219179e02842142c7b5cf) |
+| OverlookShop (Glance Vault shop) | [`0x756665090768ea70002219179e02842142c7b5cf`](https://bscscan.com/address/0x756665090768ea70002219179e02842142c7b5cf) | [Exact match on Sourcify](https://repo.sourcify.dev/56/0x756665090768ea70002219179e02842142c7b5cf) |
 | Overlook Marketplace | [`0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3`](https://bscscan.com/address/0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3) | [Exact match on Sourcify](https://repo.sourcify.dev/56/0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3) |
 | OverlookStaking (escrow staking) | [`0x614612cdEd4964cb4d3f63c2c8655b173e39De5F`](https://bscscan.com/address/0x614612cdEd4964cb4d3f63c2c8655b173e39De5F) | [Exact match on Sourcify](https://repo.sourcify.dev/56/0x614612cdEd4964cb4d3f63c2c8655b173e39De5F); source also verified on BscScan |
 
@@ -78,7 +78,7 @@ Game results, Looks Points, quest claims and purchases are all decided and valid
 
 - Xannrz — Founder & Creator
 - Kael — Community
-- Renzo — Glance Spin & Utility
+- Renzo — Glance Vault & Utility
 - Vex — Art & Quality Check
 
 ## Contact

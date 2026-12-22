@@ -7,6 +7,7 @@ Holding a Look is the entry point to the Overlook ecosystem: Glance Scratch, col
 ## Links
 
 - Website: https://overlook.loc.cc
+- Mint: https://overlook.loc.cc/mint (or on OpenSea — same stage, same price)
 - Glance Scratch: https://overlook.loc.cc/play
 - Marketplace: https://overlook.loc.cc/market
 - Ecosystem: https://overlook.loc.cc/ecosystem
@@ -19,7 +20,7 @@ Holding a Look is the entry point to the Overlook ecosystem: Glance Scratch, col
 - X: https://x.com/xenon_d62
 - Telegram: https://t.me/overlooknft
 - Stake: https://overlook.loc.cc/stake
-- Telegram Bot: https://t.me/overlooknft_bot (opens Play, Marketplace, Stake, Ecosystem, Docs and Tokenomics inside Telegram)
+- Telegram Bot: https://t.me/overlooknft_bot (Mint button opens the website mint page; Play, Marketplace, Stake, Ecosystem, Docs and Tokenomics open inside Telegram)
 
 ## The collection
 
@@ -33,7 +34,7 @@ Each Look is built from 8 trait slots — hair style, hair color, eyes, expressi
 
 Every portrait was checked one by one before reveal. The pose never changes; if a trait combination looked wrong, it was redone.
 
-Minting happens on OpenSea. The website links straight there — there is no minting on the website itself. The OpenSea collection banner is a still image — the yellow eye and OVERLOOK on BNB yellow — on both desktop and mobile, with no animation.
+You can mint right on the website at https://overlook.loc.cc/mint, or on OpenSea — both use the same OpenSea SeaDrop stage (0.00006 BNB, open until 15 December 2027), so the price is the same either way. The OpenSea collection banner is a still image — the yellow eye and OVERLOOK on BNB yellow — on both desktop and mobile, with no animation.
 
 ## The ecosystem
 
@@ -68,7 +69,7 @@ only the ones below and on https://overlook.loc.cc/whitepaper
 | Overlook Marketplace | [`0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3`](https://bscscan.com/address/0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3) | [Exact match on Sourcify](https://repo.sourcify.dev/56/0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3) |
 | OverlookStaking (escrow staking) | [`0x614612cdEd4964cb4d3f63c2c8655b173e39De5F`](https://bscscan.com/address/0x614612cdEd4964cb4d3f63c2c8655b173e39De5F) | [Exact match on Sourcify](https://repo.sourcify.dev/56/0x614612cdEd4964cb4d3f63c2c8655b173e39De5F); source also verified on BscScan |
 
-Minting happens on OpenSea: https://opensea.io/collection/overlook-32532464
+Mint on the website: https://overlook.loc.cc/mint — or on OpenSea: https://opensea.io/collection/overlook-32532464 (same stage, same price)
 
 ## Security
 
@@ -85,7 +86,8 @@ Game results, Looks Points, quest claims and purchases are all decided and valid
 
 - Email: [rzxann@gmail.com](mailto:rzxann@gmail.com)
 - Telegram: https://t.me/overlooknft
-- Telegram Bot: https://t.me/overlooknft_bot — opens Play, Marketplace, Stake,
-  Ecosystem, Docs and Tokenomics inside Telegram
+- Telegram Bot: https://t.me/overlooknft_bot — Mint button opens the website
+  mint page; Play, Marketplace, Stake, Ecosystem, Docs and Tokenomics open
+  inside Telegram
 - X: [@xenon_d62](https://x.com/xenon_d62)
 - Website: https://overlook.loc.cc

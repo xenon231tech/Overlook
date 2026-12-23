@@ -17,6 +17,7 @@ Holding a Look is the entry point to the Overlook ecosystem: Glance Scratch, col
 - Docs: https://overlook.loc.cc/docs
 - Tokenomics: https://overlook.loc.cc/tokenomics
 - OpenSea: https://opensea.io/collection/overlook-32532464
+- DappBay: https://dappbay.bnbchain.org/detail/overlook (listed on BNB Chain's official dApp directory)
 - X: https://x.com/xenon_d62
 - Telegram: https://t.me/overlooknft
 - Stake: https://overlook.loc.cc/stake

@@ -2,12 +2,14 @@
 
 3,333 Looks on BNB Chain. Every portrait shares one locked pose — back turned, head over the shoulder, one last glance back at you. Only the traits change.
 
-Holding a Look is the entry point to the Overlook ecosystem: Glance Scratch, collectible cards, Looks Points, quests, a shop, a marketplace and a leaderboard, all built around the collection.
+Holding a Look is the entry point to the Overlook ecosystem: Glance Scratch, collectible cards, Looks Points, quests, a shop, a marketplace and a leaderboard, all built around the collection. Aurelook, the companion collection of 2,222 Aurelia portraits, feeds extra daily scratches into the same Glance Scratch.
+
+The website uses a bold yellow pop-poster design — BNB yellow (#F0B90B), black and white, huge italic headlines and tilted thick-border cards. The Glance Scratch card itself is black, with the yellow eye logo and OVERLOOK / GLANCE SCRATCH on its face.
 
 ## Links
 
 - Website: https://overlook.loc.cc
-- Mint: https://overlook.loc.cc/mint (or on OpenSea — same stage, same price)
+- Mint: https://overlook.loc.cc/mint (or on OpenSea — same stage, same terms)
 - Glance Scratch: https://overlook.loc.cc/play
 - Marketplace: https://overlook.loc.cc/market
 - Ecosystem: https://overlook.loc.cc/ecosystem
@@ -16,9 +18,12 @@ Holding a Look is the entry point to the Overlook ecosystem: Glance Scratch, col
 - Whitepaper: https://overlook.loc.cc/whitepaper
 - Docs: https://overlook.loc.cc/docs
 - Tokenomics: https://overlook.loc.cc/tokenomics
-- OpenSea: https://opensea.io/collection/overlook-32532464
+- Aurelook: https://overlook.loc.cc/aurelook
+- OpenSea (Overlook): https://opensea.io/collection/overlook-32532464
+- OpenSea (Aurelook): https://opensea.io/collection/aurelook
 - DappBay: https://dappbay.bnbchain.org/detail/overlook (listed on BNB Chain's official dApp directory)
-- X: https://x.com/xenon_d62
+- X (official): https://x.com/Overlookbsc
+- X (founder): https://x.com/xenon_d62
 - Telegram: https://t.me/overlooknft
 - Stake: https://overlook.loc.cc/stake
 - Telegram Bot: https://t.me/overlooknft_bot (Mint button opens the website mint page; Play, Marketplace, Stake, Ecosystem, Docs and Tokenomics open inside Telegram)
@@ -35,27 +40,37 @@ Each Look is built from 8 trait slots — hair style, hair color, eyes, expressi
 
 Every portrait was checked one by one before reveal. The pose never changes; if a trait combination looked wrong, it was redone.
 
-You can mint right on the website at https://overlook.loc.cc/mint, or on OpenSea — both use the same OpenSea SeaDrop stage (0.00006 BNB, open until 15 December 2027), so the price is the same either way. The OpenSea collection banner is a still image — the yellow eye and OVERLOOK on BNB yellow — on both desktop and mobile, with no animation.
+You can mint right on the website at https://overlook.loc.cc/mint, or on OpenSea — both use the same OpenSea SeaDrop stage, so the terms are the same either way. The OpenSea collection banner is a still image — one Look on solid BNB yellow with OVERLOOK whole and centred — on both desktop and mobile, with no animation.
+
+## Aurelook, the companion collection
+
+- Supply: 2,222
+- Chain: BNB Smart Chain
+- Contract: `0x81f8e69c14e1a96bc6c9bfb6eb4edcfa2ab942fa`
+- OpenSea: https://opensea.io/collection/aurelook
+- Page: https://overlook.loc.cc/aurelook
+
+Aurelia, the Golden Empress, holds the same locked over-the-shoulder gaze in every portrait, on a solid yellow background. Each Aurelook carries 10 traits — 9 image traits plus **Overlook Scratches**, which adds daily Glance Scratch allowance: Common 1, Rare 2, Epic 3 or Legendary 5 scratches per day. Aurelook-only holders can play Glance Scratch with that allowance; holding both collections stacks. Mint stages and current terms are listed on the Aurelook page and on OpenSea. The Marketplace and escrow staking are Looks-only; Aurelook is not listed or staked there.
 
 ## The ecosystem
 
 Glance Scratch is the core of the holder ecosystem, not a side extra. Play. Earn Looks Points. Stake Looks.
 
-- **Scratches** — 1 Look = 5 scratches/day. More Looks, more scratches. VIP Pass doubles the daily allowance. Non-holders get 3 free scratches total to try the game, then need a Look or a shop pack to keep playing.
-- **Cards** — Scratches drop collectible cards, from common pulls to limited and foil ones (a foil card earns 750 Looks Points), with combo streaks for back-to-back good pulls. Every scratch also rolls server-side for one special reward card, and the three are mutually exclusive: a bonus scratch card (2%, +1 scratch), a boost card (1%, 2x Looks Points for your next 3 scratches, capped at 10), or a mystery card (1% — 50% chance of +150 Looks Points, 30% chance of +2 scratches, 20% chance of a boost card).
+- **Scratches** — 1 Look = 5 scratches/day, plus the Overlook Scratches trait on each Aurelook you hold (1/2/3/5 per day by rarity) and any level bonus; VIP Pass doubles the daily total. The scratch surface is the black Overlook card with the yellow eye logo — tap it and the card opens right away. Non-holders get 3 free scratches total to try the game, then need a Look, an Aurelook or a shop pack to keep playing.
+- **Cards** — Scratches drop collectible cards, from common pulls to limited ones and the rare foil reward card (750 Looks Points), with combo streaks for back-to-back good pulls. Every scratch also rolls server-side for one special reward card, and the three are mutually exclusive: a bonus scratch card (2%, +1 scratch), a boost card (1%, 2x Looks Points for your next 3 scratches, capped at 10), or a mystery card (1% — 50% chance of +150 Looks Points, 30% chance of +2 scratches, 20% chance of a boost card).
 - **Looks Points** — cards, quests and daily play earn Looks Points. Every balance change is recorded in a server-side ledger, and players can see their own Looks Points history in their profile.
 - **Quest** — daily missions, a daily reward with login streak, Daily Lucky Wheel and Bonus Wheel, each with clear progress, status and a daily reset countdown. Claims are validated server-side and can only be claimed once.
 - **Shop** — Looks Points can be exchanged for extra scratches (holders), and scratch packs, bundles (scratches + boost + bonus Looks Points), boosts, a Starter Pack and VIP Pass (weekly 7 days or 30 days) can be bought with BNB through the OverlookShop contract: `0x756665090768ea70002219179e02842142c7b5cf`. Purchases are verified on-chain before anything is credited, exactly once.
 - **Progression** — player levels, XP, 27 achievement badges (including Bonus Scratch, Boost, Mystery, Level 10/15/20, 100K Looks Points and 1,000 Scratches), collection progress and a live leaderboard (season, monthly, weekly and all time) at https://overlook.loc.cc/play
 - **Your Looks** — held Looks are verified on-chain in your profile, with the daily scratch allowance broken down per Look.
 - **Airdrop** — Looks Points matter. No token or claim is live yet; nothing is promised on amount or timing.
-- **Marketplace** — buy and sell official Looks at https://overlook.loc.cc/market. Non-custodial: a listed Look stays in the seller's wallet until it sells. Listing is gasless — after a one-time marketplace approval, sellers list with a free EIP-712 signature and pay no gas — several Looks can be listed in one flow at one price (cancelling is also a free signature); the buyer settles on-chain. Sellers pick the payment currency — BNB, USDT, USDC, BTCB, ETH, XRP, SOL, DOGE, ADA or CAKE — and keep 95% of the sale price, paid automatically in the same transaction (2% marketplace fee + 3% creator royalty). Contract: `0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3`, verified exact match on Sourcify.
-- **Stake** — escrow staking is live and the pools are active at https://overlook.loc.cc/stake. Staking transfers your Look into the OverlookStaking contract `0x614612cdEd4964cb4d3f63c2c8655b173e39De5F`, where it stays locked until its unlock time: there is no early unstake, and an escrowed Look cannot be sold or transferred. The depositor stays the beneficiary, so each escrowed Look still gives its beneficiary 5 scratches/day in Glance Scratch. Pick a pool per Look — 7 days Starter (75 Looks Points/day, 525 total), 30 days Advanced (100/day, 3,000 total), 60 days Elite (130/day, 7,800 total) or 90 days Legend (175/day, 15,750 total) — from a fixed reward budget of 10,000,000 Looks Points, reserved up front when you stake. Claim accrued Looks Points any time for each full day; after unlock, unstaking returns the NFT and auto-claims whatever remains. A Look listed on the Marketplace cannot be staked.
+- **Marketplace** — buy and sell official Looks (Looks-only; Aurelook is not traded here) at https://overlook.loc.cc/market. Non-custodial: a listed Look stays in the seller's wallet until it sells. Listing is gasless — after a one-time marketplace approval, sellers list with a free EIP-712 signature and pay no gas — several Looks can be listed in one flow at one price (cancelling is also a free signature); the buyer settles on-chain. Sellers pick the payment currency — BNB, USDT, USDC, BTCB, ETH, XRP, SOL, DOGE, ADA or CAKE — and keep 95% of the sale price, paid automatically in the same transaction (2% marketplace fee + 3% creator royalty). Contract: `0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3`, verified exact match on Sourcify.
+- **Stake** — escrow staking for Looks (Looks-only; Aurelook cannot be staked) is live and the pools are active at https://overlook.loc.cc/stake. Staking transfers your Look into the OverlookStaking contract `0x614612cdEd4964cb4d3f63c2c8655b173e39De5F`, where it stays locked until its unlock time: there is no early unstake, and an escrowed Look cannot be sold or transferred. The depositor stays the beneficiary, so each escrowed Look still gives its beneficiary 5 scratches/day in Glance Scratch. Pick a pool per Look — 7 days Starter (75 Looks Points/day, 525 total), 30 days Advanced (100/day, 3,000 total), 60 days Elite (130/day, 7,800 total) or 90 days Legend (175/day, 15,750 total) — from a fixed reward budget of 10,000,000 Looks Points, reserved up front when you stake. Claim accrued Looks Points any time for each full day; after unlock, unstaking returns the NFT and auto-claims whatever remains. A Look listed on the Marketplace cannot be staked.
 - **Partners** — brands and projects can build campaigns and sponsored missions with Overlook: https://overlook.loc.cc/partners. No partner is claimed before both sides confirm it.
 
 ## Tokenomics
 
-The Overlook Tokenomics are published at https://overlook.loc.cc/tokenomics — a fixed supply of 1,000,000,000 tokens with allocation, distribution and vesting tables. Ticker, contract, launch timing and price are To Be Announced; no token is live or available to buy. Looks Points remain the internal Glance Scratch points system, with no promised conversion.
+The Overlook Tokenomics are published at https://overlook.loc.cc/tokenomics — a fixed supply of 1,000,000,000 tokens with allocation, distribution and vesting tables. Ticker, contract, launch timing and price are To Be Announced. Looks Points remain the internal Glance Scratch points system, with no promised conversion.
 
 ## Contracts
 
@@ -68,9 +83,10 @@ only the ones below and on https://overlook.loc.cc/whitepaper
 | Overlook NFT (Look #1–#3333) | [`0x5efe72552129c36bec045622f63092e62de8b83f`](https://bscscan.com/address/0x5efe72552129c36bec045622f63092e62de8b83f) | Implementation [`0x09a26fc8fcef18192e267d7a6da9dfb4be81dd6a`](https://repo.sourcify.dev/56/0x09a26fc8fcef18192e267d7a6da9dfb4be81dd6a) verified on Sourcify; the proxy itself is not Sourcify-verified |
 | OverlookShop (Glance Scratch shop) | [`0x756665090768ea70002219179e02842142c7b5cf`](https://bscscan.com/address/0x756665090768ea70002219179e02842142c7b5cf) | [Exact match on Sourcify](https://repo.sourcify.dev/56/0x756665090768ea70002219179e02842142c7b5cf) |
 | Overlook Marketplace | [`0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3`](https://bscscan.com/address/0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3) | [Exact match on Sourcify](https://repo.sourcify.dev/56/0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3) |
+| Aurelook NFT (Aurelia, 2,222) | [`0x81f8e69c14e1a96bc6c9bfb6eb4edcfa2ab942fa`](https://bscscan.com/address/0x81f8e69c14e1a96bc6c9bfb6eb4edcfa2ab942fa) | Source verified on BscScan |
 | OverlookStaking (escrow staking) | [`0x614612cdEd4964cb4d3f63c2c8655b173e39De5F`](https://bscscan.com/address/0x614612cdEd4964cb4d3f63c2c8655b173e39De5F) | [Exact match on Sourcify](https://repo.sourcify.dev/56/0x614612cdEd4964cb4d3f63c2c8655b173e39De5F); source also verified on BscScan |
 
-Mint on the website: https://overlook.loc.cc/mint — or on OpenSea: https://opensea.io/collection/overlook-32532464 (same stage, same price)
+Mint on the website: https://overlook.loc.cc/mint — or on OpenSea: https://opensea.io/collection/overlook-32532464 (same stage, same terms)
 
 ## Security
 
@@ -90,5 +106,6 @@ Game results, Looks Points, quest claims and purchases are all decided and valid
 - Telegram Bot: https://t.me/overlooknft_bot — Mint button opens the website
   mint page; Play, Marketplace, Stake, Ecosystem, Docs and Tokenomics open
   inside Telegram
-- X: [@xenon_d62](https://x.com/xenon_d62)
+- X (official): [@Overlookbsc](https://x.com/Overlookbsc)
+- X (founder): [@xenon_d62](https://x.com/xenon_d62)
 - Website: https://overlook.loc.cc

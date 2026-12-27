@@ -25,6 +25,7 @@ The website uses a bold yellow pop-poster design — BNB yellow (#F0B90B), black
 - X (official): https://x.com/Overlookbsc
 - X (founder): https://x.com/xenon_d62
 - Telegram: https://t.me/overlooknft
+- Discord: https://discord.gg/K8kWHX8Ede (official Overlook & Aurelook server)
 - Stake: https://overlook.loc.cc/stake
 - Telegram Bot: https://t.me/overlooknft_bot (Mint button opens the website mint page; Play, Marketplace, Stake, Ecosystem, Docs and Tokenomics open inside Telegram)
 
@@ -103,6 +104,7 @@ Game results, Looks Points, quest claims and purchases are all decided and valid
 
 - Email: [rzxann@gmail.com](mailto:rzxann@gmail.com)
 - Telegram: https://t.me/overlooknft
+- Discord: https://discord.gg/K8kWHX8Ede
 - Telegram Bot: https://t.me/overlooknft_bot — Mint button opens the website
   mint page; Play, Marketplace, Stake, Ecosystem, Docs and Tokenomics open
   inside Telegram

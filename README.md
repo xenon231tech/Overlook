@@ -2,7 +2,7 @@
 
 3,333 Looks on BNB Chain. Every portrait shares one locked pose — back turned, head over the shoulder, one last glance back at you. Only the traits change.
 
-Holding a Look is the entry point to the Overlook ecosystem: Glance Scratch, collectible cards, Looks Points, quests, a shop, a marketplace and a leaderboard, all built around the collection. Aurelook, the companion collection of 2,222 Aurelia portraits, feeds extra daily scratches into the same Glance Scratch.
+Holding a Look is the entry point to the Overlook ecosystem: Glance Scratch, Overlook Mine, collectible cards, Looks Points, quests, a shop, a marketplace and a leaderboard, all built around the collection. Aurelook, the companion collection of 2,222 Aurelia portraits, feeds extra daily scratches into the same Glance Scratch.
 
 The website uses a bold yellow pop-poster design — BNB yellow (#F0B90B), black and white, huge italic headlines and tilted thick-border cards. The Glance Scratch card itself is black, with the yellow eye logo and OVERLOOK / GLANCE SCRATCH on its face.
 
@@ -11,6 +11,7 @@ The website uses a bold yellow pop-poster design — BNB yellow (#F0B90B), black
 - Website: https://overlook.loc.cc
 - Mint: https://overlook.loc.cc/mint (or on OpenSea — same stage, same terms)
 - Glance Scratch: https://overlook.loc.cc/play
+- Overlook Mine: https://overlook.loc.cc/mine
 - Marketplace: https://overlook.loc.cc/market
 - Ecosystem: https://overlook.loc.cc/ecosystem
 - Partners: https://overlook.loc.cc/partners
@@ -27,7 +28,7 @@ The website uses a bold yellow pop-poster design — BNB yellow (#F0B90B), black
 - Telegram: https://t.me/overlooknft
 - Discord: https://discord.gg/K8kWHX8Ede (official Overlook & Aurelook server)
 - Stake: https://overlook.loc.cc/stake
-- Telegram Bot: https://t.me/overlooknft_bot (Mint button opens the website mint page; Play, Marketplace, Stake, Ecosystem, Docs and Tokenomics open inside Telegram)
+- Telegram Bot: https://t.me/overlooknft_bot (information bot — its buttons open the website outside Telegram; try /play and /mine)
 
 ## The collection
 
@@ -58,6 +59,7 @@ Aurelia, the Golden Empress, holds the same locked over-the-shoulder gaze in eve
 Glance Scratch is the core of the holder ecosystem, not a side extra. Play. Earn Looks Points. Stake Looks.
 
 - **Scratches** — 1 Look = 5 scratches/day, plus the Overlook Scratches trait on each Aurelook you hold (1/2/3/5 per day by rarity) and any level bonus; VIP Pass doubles the daily total. The scratch surface is the black Overlook card with the yellow eye logo — tap it and the card opens right away. Non-holders get 3 free scratches total to try the game, then need a Look, an Aurelook or a shop pack to keep playing.
+- **Overlook Mine** — tap the crystal and break it for Looks Points at https://overlook.loc.cc/mine. 1 Look = 5 Energy a day, reset at 00:00 UTC; one tap spends 1 Energy and earns 8 to 150 Looks Points, with a rare GOLD crystal worth 375. Mine rewards land in the same Looks Points balance as Glance Scratch. Need more Energy? The in-page Market Energy sells Energy packs and bundles for BNB on BNB Chain, and bought Energy does not expire. Your Looks stay in your wallet — nothing is locked to mine — and Aurelook does not add Energy. There is no exchange: Energy and Looks Points stay inside Overlook.
 - **Cards** — Scratches drop collectible cards, from common pulls to limited ones and the rare foil reward card (750 Looks Points), with combo streaks for back-to-back good pulls. Every scratch also rolls server-side for one special reward card, and the three are mutually exclusive: a bonus scratch card (2%, +1 scratch), a boost card (1%, 2x Looks Points for your next 3 scratches, capped at 10), or a mystery card (1% — 50% chance of +150 Looks Points, 30% chance of +2 scratches, 20% chance of a boost card).
 - **Looks Points** — cards, quests and daily play earn Looks Points. Every balance change is recorded in a server-side ledger, and players can see their own Looks Points history in their profile.
 - **Quest** — daily missions, a daily reward with login streak, Daily Lucky Wheel and Bonus Wheel, each with clear progress, status and a daily reset countdown. Claims are validated server-side and can only be claimed once.
@@ -105,9 +107,8 @@ Game results, Looks Points, quest claims and purchases are all decided and valid
 - Email: [rzxann@gmail.com](mailto:rzxann@gmail.com)
 - Telegram: https://t.me/overlooknft
 - Discord: https://discord.gg/K8kWHX8Ede
-- Telegram Bot: https://t.me/overlooknft_bot — Mint button opens the website
-  mint page; Play, Marketplace, Stake, Ecosystem, Docs and Tokenomics open
-  inside Telegram
+- Telegram Bot: https://t.me/overlooknft_bot — information bot; its buttons
+  open the website outside Telegram (/play, /mine, /mint, /market, /stake)
 - X (official): [@Overlookbsc](https://x.com/Overlookbsc)
 - X (founder): [@xenon_d62](https://x.com/xenon_d62)
 - Website: https://overlook.loc.cc

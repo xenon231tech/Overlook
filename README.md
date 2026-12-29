@@ -2,7 +2,7 @@
 
 3,333 Looks on BNB Chain. Every portrait shares one locked pose — back turned, head over the shoulder, one last glance back at you. Only the traits change.
 
-Holding a Look is the entry point to the Overlook ecosystem: Glance Scratch, Overlook Mine, collectible cards, Looks Points, quests, a shop, a marketplace and a leaderboard, all built around the collection. Aurelook, the companion collection of 2,222 Aurelia portraits, feeds extra daily scratches into the same Glance Scratch.
+Holding a Look is the entry point to the Overlook ecosystem: Glance Scratch, Overlook Mine, collectible cards, Looks Points, quests, a shop, a marketplace, a bounty marketplace and a leaderboard, all built around the collection. Aurelook, the companion collection of 2,222 Aurelia portraits, feeds extra daily scratches into the same Glance Scratch.
 
 The website uses a bold yellow pop-poster design — BNB yellow (#F0B90B), black and white, huge italic headlines and tilted thick-border cards. The Glance Scratch card itself is black, with the yellow eye logo and OVERLOOK / GLANCE SCRATCH on its face.
 
@@ -12,6 +12,7 @@ The website uses a bold yellow pop-poster design — BNB yellow (#F0B90B), black
 - Mint: https://overlook.loc.cc/mint (or on OpenSea — same stage, same terms)
 - Glance Scratch: https://overlook.loc.cc/play
 - Overlook Mine: https://overlook.loc.cc/mine
+- Overlook Bounty: https://overlook.loc.cc/bounty
 - Marketplace: https://overlook.loc.cc/market
 - Ecosystem: https://overlook.loc.cc/ecosystem
 - Partners: https://overlook.loc.cc/partners
@@ -69,6 +70,7 @@ Glance Scratch is the core of the holder ecosystem, not a side extra. Play. Earn
 - **Airdrop** — Looks Points matter. No token or claim is live yet; nothing is promised on amount or timing.
 - **Marketplace** — buy and sell official Looks (Looks-only; Aurelook is not traded here) at https://overlook.loc.cc/market. Non-custodial: a listed Look stays in the seller's wallet until it sells. Listing is gasless — after a one-time marketplace approval, sellers list with a free EIP-712 signature and pay no gas — several Looks can be listed in one flow at one price (cancelling is also a free signature); the buyer settles on-chain. Sellers pick the payment currency — BNB, USDT, USDC, BTCB, ETH, XRP, SOL, DOGE, ADA or CAKE — and keep 95% of the sale price, paid automatically in the same transaction (2% marketplace fee + 3% creator royalty). Contract: `0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3`, verified exact match on Sourcify.
 - **Stake** — escrow staking for Looks (Looks-only; Aurelook cannot be staked) is live and the pools are active at https://overlook.loc.cc/stake. Staking transfers your Look into the OverlookStaking contract `0x614612cdEd4964cb4d3f63c2c8655b173e39De5F`, where it stays locked until its unlock time: there is no early unstake, and an escrowed Look cannot be sold or transferred. The depositor stays the beneficiary, so each escrowed Look still gives its beneficiary 5 scratches/day in Glance Scratch. Pick a pool per Look — 7 days Starter (75 Looks Points/day, 525 total), 30 days Advanced (100/day, 3,000 total), 60 days Elite (130/day, 7,800 total) or 90 days Legend (175/day, 15,750 total) — from a fixed reward budget of 10,000,000 Looks Points, reserved up front when you stake. Claim accrued Looks Points any time for each full day; after unlock, unstaking returns the NFT and auto-claims whatever remains. A Look listed on the Marketplace cannot be staked.
+- **Overlook Bounty** — a Web3 bounty marketplace at https://overlook.loc.cc/bounty. Post a bounty, hunters apply and deliver, and the BNB reward is locked in the OverlookBountyEscrow contract `0x1fb710eBA72fcF3C1CeBb65CB0A00808d7f46112` when the bounty is published, then released to the winner's withdrawable balance when the creator picks a winner. Rewards are BNB-only and only ever move through escrow — never send BNB to a person to claim a reward. Posting fee: 0.001 BNB, or half for Look and Aurelook holders (0.0005 BNB), who also get a holder badge and list first. Apply, deliver, creator–hunter chat and blind reputation ratings all happen on the site, with an anti-scam filter on posts and messages. There is no official Overlook Bounty token.
 - **Partners** — brands and projects can build campaigns and sponsored missions with Overlook: https://overlook.loc.cc/partners. No partner is claimed before both sides confirm it.
 
 ## Tokenomics
@@ -87,6 +89,7 @@ only the ones below and on https://overlook.loc.cc/whitepaper
 | OverlookShop (Glance Scratch shop) | [`0x756665090768ea70002219179e02842142c7b5cf`](https://bscscan.com/address/0x756665090768ea70002219179e02842142c7b5cf) | [Exact match on Sourcify](https://repo.sourcify.dev/56/0x756665090768ea70002219179e02842142c7b5cf) |
 | Overlook Marketplace | [`0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3`](https://bscscan.com/address/0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3) | [Exact match on Sourcify](https://repo.sourcify.dev/56/0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3) |
 | Aurelook NFT (Aurelia, 2,222) | [`0x81f8e69c14e1a96bc6c9bfb6eb4edcfa2ab942fa`](https://bscscan.com/address/0x81f8e69c14e1a96bc6c9bfb6eb4edcfa2ab942fa) | Source verified on BscScan |
+| OverlookBountyEscrow (Overlook Bounty) | [`0x1fb710eBA72fcF3C1CeBb65CB0A00808d7f46112`](https://bscscan.com/address/0x1fb710eBA72fcF3C1CeBb65CB0A00808d7f46112) | Source verified on BscScan |
 | OverlookStaking (escrow staking) | [`0x614612cdEd4964cb4d3f63c2c8655b173e39De5F`](https://bscscan.com/address/0x614612cdEd4964cb4d3f63c2c8655b173e39De5F) | [Exact match on Sourcify](https://repo.sourcify.dev/56/0x614612cdEd4964cb4d3f63c2c8655b173e39De5F); source also verified on BscScan |
 
 Mint on the website: https://overlook.loc.cc/mint — or on OpenSea: https://opensea.io/collection/overlook-32532464 (same stage, same terms)

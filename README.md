@@ -2,7 +2,7 @@
 
 3,333 Looks on BNB Chain. Every portrait shares one locked pose — back turned, head over the shoulder, one last glance back at you. Only the traits change.
 
-Holding a Look is the entry point to the Overlook ecosystem: Glance Scratch, Overlook Mine, collectible cards, Looks Points, quests, a shop, a marketplace, a bounty marketplace and a leaderboard, all built around the collection. Aurelook, the companion collection of 2,222 Aurelia portraits, feeds extra daily scratches into the same Glance Scratch.
+Holding a Look is the entry point to the Overlook ecosystem: Glance Scratch, Overlook Mine, collectible cards, Looks Points, quests, a shop, a marketplace, a bounty marketplace and a leaderboard, all built around the collection. Aurelook, the companion collection of 2,222 Aurelia portraits, feeds extra daily scratches into the same Glance Scratch. LeafyLook, a 10,000-piece collection on BNB Chain, joins the same ecosystem.
 
 The website uses a bold yellow pop-poster design — BNB yellow (#F0B90B), black and white, huge italic headlines and tilted thick-border cards. The Glance Scratch card itself is black, with the yellow eye logo and OVERLOOK / GLANCE SCRATCH on its face.
 
@@ -21,15 +21,18 @@ The website uses a bold yellow pop-poster design — BNB yellow (#F0B90B), black
 - Docs: https://overlook.loc.cc/docs
 - Tokenomics: https://overlook.loc.cc/tokenomics
 - Aurelook: https://overlook.loc.cc/aurelook
+- LeafyLook: https://overlook.loc.cc/LeafyLook
+- LeafyLook gallery: https://leafylook-gallery-xenon231techs-projects.vercel.app
 - OpenSea (Overlook): https://opensea.io/collection/overlook-32532464
 - OpenSea (Aurelook): https://opensea.io/collection/aurelook
+- OpenSea (LeafyLook): https://opensea.io/collection/leafylook
 - DappBay: https://dappbay.bnbchain.org/detail/overlook (listed on BNB Chain's official dApp directory)
 - X (official): https://x.com/Overlookbsc
 - X (founder): https://x.com/xenon_d62
 - Telegram: https://t.me/overlooknft
 - Discord: https://discord.gg/K8kWHX8Ede (official Overlook & Aurelook server)
 - Stake: https://overlook.loc.cc/stake
-- Telegram Bot: https://t.me/overlooknft_bot (information bot — its buttons open the website outside Telegram; try /play and /mine)
+- Telegram Bot: https://t.me/overlooknft_bot (information bot — its buttons open the website outside Telegram; try /play, /mine and /leafylook)
 
 ## The collection
 
@@ -54,6 +57,21 @@ You can mint right on the website at https://overlook.loc.cc/mint, or on OpenSea
 - Page: https://overlook.loc.cc/aurelook
 
 Aurelia, the Golden Empress, holds the same locked over-the-shoulder gaze in every portrait, on a solid yellow background. Each Aurelook carries 10 traits — 9 image traits plus **Overlook Scratches**, which adds daily Glance Scratch allowance: Common 1, Rare 2, Epic 3 or Legendary 5 scratches per day. Aurelook-only holders can play Glance Scratch with that allowance; holding both collections stacks. Mint stages and current terms are listed on the Aurelook page and on OpenSea. The Marketplace and escrow staking are Looks-only; Aurelook is not listed or staked there.
+
+## LeafyLook
+
+- Supply: 10,000
+- Chain: BNB Smart Chain
+- Symbol: LEAFLOOK
+- Contract: `0x718bb9cdf7cd782856058fd1f6f8c95fc88ba910`
+- OpenSea: https://opensea.io/collection/leafylook
+- Page: https://overlook.loc.cc/LeafyLook
+- Gallery: https://leafylook-gallery-xenon231techs-projects.vercel.app
+- Reveal: instant
+
+LeafyLook carries 12 traits. Its utility traits are designed to add Glance Scratch allowance (+1/+2/+3/+5 scratches per day) and Overlook Mine Energy (+2/+5/+10/+25 Energy per day) by rarity. Backend utility activation is not live yet — holding a LeafyLook does not add scratches or Energy today, and no activation date is promised here.
+
+Mint stages: Team, 30 Dec 2026 14:00-17:00 WIB, free, max 3 per wallet. New Year LeafyLook from 30 Dec 2026 17:00 WIB at 0.0000475 BNB, no per-wallet limit, until sold out. Current terms are listed on the LeafyLook page and on OpenSea.
 
 ## The ecosystem
 
@@ -89,6 +107,7 @@ only the ones below and on https://overlook.loc.cc/whitepaper
 | OverlookShop (Glance Scratch shop) | [`0x756665090768ea70002219179e02842142c7b5cf`](https://bscscan.com/address/0x756665090768ea70002219179e02842142c7b5cf) | [Exact match on Sourcify](https://repo.sourcify.dev/56/0x756665090768ea70002219179e02842142c7b5cf) |
 | Overlook Marketplace | [`0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3`](https://bscscan.com/address/0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3) | [Exact match on Sourcify](https://repo.sourcify.dev/56/0xFeDaee07df329a7c53E705C8Dc4425EA78eca6B3) |
 | Aurelook NFT (Aurelia, 2,222) | [`0x81f8e69c14e1a96bc6c9bfb6eb4edcfa2ab942fa`](https://bscscan.com/address/0x81f8e69c14e1a96bc6c9bfb6eb4edcfa2ab942fa) | Source verified on BscScan |
+| LeafyLook NFT (LEAFLOOK, 10,000) | [`0x718bb9cdf7cd782856058fd1f6f8c95fc88ba910`](https://bscscan.com/address/0x718bb9cdf7cd782856058fd1f6f8c95fc88ba910) | OpenSea collection: https://opensea.io/collection/leafylook |
 | OverlookBountyEscrow (Overlook Bounty) | [`0x1fb710eBA72fcF3C1CeBb65CB0A00808d7f46112`](https://bscscan.com/address/0x1fb710eBA72fcF3C1CeBb65CB0A00808d7f46112) | Source verified on BscScan |
 | OverlookStaking (escrow staking) | [`0x614612cdEd4964cb4d3f63c2c8655b173e39De5F`](https://bscscan.com/address/0x614612cdEd4964cb4d3f63c2c8655b173e39De5F) | [Exact match on Sourcify](https://repo.sourcify.dev/56/0x614612cdEd4964cb4d3f63c2c8655b173e39De5F); source also verified on BscScan |
 

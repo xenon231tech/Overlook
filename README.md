@@ -22,7 +22,6 @@ The website uses a bold yellow pop-poster design — BNB yellow (#F0B90B), black
 - Tokenomics: https://overlook.loc.cc/tokenomics
 - Aurelook: https://overlook.loc.cc/aurelook
 - LeafyLook: https://overlook.loc.cc/LeafyLook
-- LeafyLook gallery: https://leafylook-gallery-xenon231techs-projects.vercel.app
 - OpenSea (Overlook): https://opensea.io/collection/overlook-32532464
 - OpenSea (Aurelook): https://opensea.io/collection/aurelook
 - OpenSea (LeafyLook): https://opensea.io/collection/leafylook
@@ -66,7 +65,6 @@ Aurelia, the Golden Empress, holds the same locked over-the-shoulder gaze in eve
 - Contract: `0x718bb9cdf7cd782856058fd1f6f8c95fc88ba910`
 - OpenSea: https://opensea.io/collection/leafylook
 - Page: https://overlook.loc.cc/LeafyLook
-- Gallery: https://leafylook-gallery-xenon231techs-projects.vercel.app
 - Reveal: instant
 
 LeafyLook carries 12 traits. Its utility traits are designed to add Glance Scratch allowance (+1/+2/+3/+5 scratches per day) and Overlook Mine Energy (+2/+5/+10/+25 Energy per day) by rarity. Backend utility activation is not live yet — holding a LeafyLook does not add scratches or Energy today, and no activation date is promised here.

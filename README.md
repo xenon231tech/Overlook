@@ -45,7 +45,7 @@ Each Look is built from 8 trait slots — hair style, hair color, eyes, expressi
 
 Every portrait was checked one by one before reveal. The pose never changes; if a trait combination looked wrong, it was redone.
 
-You can mint right on the website at https://overlook.loc.cc/mint, or on OpenSea — both use the same OpenSea SeaDrop stage, so the terms are the same either way. The OpenSea collection banner is a still image — one Look on solid BNB yellow with OVERLOOK whole and centred — on both desktop and mobile, with no animation.
+You can mint right on the website at https://overlook.loc.cc/mint, or on OpenSea — both use the same OpenSea SeaDrop stage, so the terms are the same either way. Mint price: 0.00006 BNB, open for life until the 3,333 supply sells out. Gallery, rarity and mint pages for all three collections (Overlook, Aurelook and LeafyLook) are on the website. The OpenSea collection banner is a still image — one Look on solid BNB yellow with OVERLOOK whole and centred — on both desktop and mobile, with no animation.
 
 ## Aurelook, the companion collection
 
@@ -55,7 +55,7 @@ You can mint right on the website at https://overlook.loc.cc/mint, or on OpenSea
 - OpenSea: https://opensea.io/collection/aurelook
 - Page: https://overlook.loc.cc/aurelook
 
-Aurelia, the Golden Empress, holds the same locked over-the-shoulder gaze in every portrait, on a solid yellow background. Each Aurelook carries 10 traits — 9 image traits plus **Overlook Scratches**, which adds daily Glance Scratch allowance: Common 1, Rare 2, Epic 3 or Legendary 5 scratches per day. Aurelook-only holders can play Glance Scratch with that allowance; holding both collections stacks. Mint stages and current terms are listed on the Aurelook page and on OpenSea. The Marketplace and escrow staking are Looks-only; Aurelook is not listed or staked there.
+Aurelia, the Golden Empress, holds the same locked over-the-shoulder gaze in every portrait, on a solid yellow background. Each Aurelook carries 10 traits — 9 image traits plus **Overlook Scratches**, which adds daily Glance Scratch allowance: Common 1, Rare 2, Epic 3 or Legendary 5 scratches per day. Aurelook-only holders can play Glance Scratch with that allowance; holding both collections stacks. Mint stages (all times UTC): Overlook holders mint free, max 15 per wallet, until 3 Jan 2027 20:00 UTC; partner collections (Chainworks, Azuki, BAYC, MAYC) mint free, max 2 per wallet, 3–10 Jan 2027; Public mint opens 10 Jan 2027 20:00 UTC at $1.5, open for life until sold out. Current terms are also listed on the Aurelook page and on OpenSea. The Marketplace and escrow staking are Looks-only; Aurelook is not listed or staked there.
 
 ## LeafyLook
 
@@ -67,16 +67,16 @@ Aurelia, the Golden Empress, holds the same locked over-the-shoulder gaze in eve
 - Page: https://overlook.loc.cc/LeafyLook
 - Reveal: instant
 
-LeafyLook carries 12 traits. Its utility traits are designed to add Glance Scratch allowance (+1/+2/+3/+5 scratches per day) and Overlook Mine Energy (+2/+5/+10/+25 Energy per day) by rarity. Backend utility activation is not live yet — holding a LeafyLook does not add scratches or Energy today, and no activation date is promised here.
+LeafyLook carries 12 traits. Its utility traits are live in the backend: holding a LeafyLook automatically adds Glance Scratch allowance (+1/+2/+3/+5 scratches per day) and Overlook Mine Energy (+2/+5/+10/+25 Energy per day) by rarity, stacking with Looks and Aurelook Scratches.
 
-Mint stages: Team, 30 Dec 2026 14:00-17:00 WIB, free, max 3 per wallet. New Year LeafyLook from 30 Dec 2026 17:00 WIB at 0.0000475 BNB, no per-wallet limit, until sold out. Current terms are listed on the LeafyLook page and on OpenSea.
+Mint stages (all times UTC): Team, 30 Dec 2026 07:00–10:00 UTC, free, max 3 per wallet. Public (New Year LeafyLook) from 30 Dec 2026 10:00 UTC at 0.0000475 BNB, no per-wallet limit, open for life until the 10,000 supply sells out. Current terms are also listed on the LeafyLook page and on OpenSea.
 
 ## The ecosystem
 
-Glance Scratch is the core of the holder ecosystem, not a side extra. Play. Earn Looks Points. Stake Looks.
+Glance Scratch is the core of the holder ecosystem, not a side extra. The homepage trio is Glance Scratch, Overlook Mine and Overlook Bounty (https://overlook.loc.cc/bounty). Play. Earn Looks Points. Stake Looks.
 
-- **Scratches** — 1 Look = 5 scratches/day, plus the Overlook Scratches trait on each Aurelook you hold (1/2/3/5 per day by rarity) and any level bonus; VIP Pass doubles the daily total. The scratch surface is the black Overlook card with the yellow eye logo — tap it and the card opens right away. Non-holders get 3 free scratches total to try the game, then need a Look, an Aurelook or a shop pack to keep playing.
-- **Overlook Mine** — tap the crystal and break it for Looks Points at https://overlook.loc.cc/mine. 1 Look = 5 Energy a day, reset at 00:00 UTC; one tap spends 1 Energy and earns 8 to 150 Looks Points, with a rare GOLD crystal worth 375. Mine rewards land in the same Looks Points balance as Glance Scratch. Need more Energy? The in-page Market Energy sells Energy packs and bundles for BNB on BNB Chain, and bought Energy does not expire. Your Looks stay in your wallet — nothing is locked to mine — and Aurelook does not add Energy. There is no exchange: Energy and Looks Points stay inside Overlook.
+- **Scratches** — 1 Look = 5 scratches/day, plus the Overlook Scratches trait on each Aurelook you hold (1/2/3/5 per day by rarity), the Glance Scratch trait on each LeafyLook you hold (+1/+2/+3/+5 per day by rarity) and any level bonus; VIP Pass doubles the daily total. The scratch surface is the black Overlook card with the yellow eye logo — tap it and the card opens right away. Non-holders get 3 free scratches total to try the game, then need a Look, an Aurelook or a shop pack to keep playing.
+- **Overlook Mine** — tap the crystal and break it for Looks Points at https://overlook.loc.cc/mine. 1 Look = 5 Energy a day, reset at 00:00 UTC; one tap spends 1 Energy and earns 8 to 150 Looks Points, with a rare GOLD crystal worth 375. Mine rewards land in the same Looks Points balance as Glance Scratch. Need more Energy? The in-page Market Energy sells Energy packs and bundles for BNB on BNB Chain, and bought Energy does not expire. Your Looks stay in your wallet — nothing is locked to mine. Aurelook does not add Energy; each LeafyLook you hold adds +2/+5/+10/+25 Energy per day by rarity, automatically. There is no exchange: Energy and Looks Points stay inside Overlook.
 - **Cards** — Scratches drop collectible cards, from common pulls to limited ones and the rare foil reward card (750 Looks Points), with combo streaks for back-to-back good pulls. Every scratch also rolls server-side for one special reward card, and the three are mutually exclusive: a bonus scratch card (2%, +1 scratch), a boost card (1%, 2x Looks Points for your next 3 scratches, capped at 10), or a mystery card (1% — 50% chance of +150 Looks Points, 30% chance of +2 scratches, 20% chance of a boost card).
 - **Looks Points** — cards, quests and daily play earn Looks Points. Every balance change is recorded in a server-side ledger, and players can see their own Looks Points history in their profile.
 - **Quest** — daily missions, a daily reward with login streak, Daily Lucky Wheel and Bonus Wheel, each with clear progress, status and a daily reset countdown. Claims are validated server-side and can only be claimed once.

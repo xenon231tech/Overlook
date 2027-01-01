@@ -22,7 +22,7 @@ The website uses a bold yellow pop-poster design — BNB yellow (#F0B90B), black
 - Tokenomics: https://overlook.loc.cc/tokenomics
 - Aurelook: https://overlook.loc.cc/aurelook
 - LeafyLook: https://overlook.loc.cc/LeafyLook
-- OpenSea (Overlook): https://opensea.io/collection/overlook-32532464
+- OpenSea (Overlook): https://opensea.io/collection/overlook-universe
 - OpenSea (Aurelook): https://opensea.io/collection/aurelook
 - OpenSea (LeafyLook): https://opensea.io/collection/leafylook
 - DappBay: https://dappbay.bnbchain.org/detail/overlook (listed on BNB Chain's official dApp directory)
@@ -109,7 +109,7 @@ only the ones below and on https://overlook.loc.cc/whitepaper
 | OverlookBountyEscrow (Overlook Bounty) | [`0x1fb710eBA72fcF3C1CeBb65CB0A00808d7f46112`](https://bscscan.com/address/0x1fb710eBA72fcF3C1CeBb65CB0A00808d7f46112) | Source verified on BscScan |
 | OverlookStaking (escrow staking) | [`0x614612cdEd4964cb4d3f63c2c8655b173e39De5F`](https://bscscan.com/address/0x614612cdEd4964cb4d3f63c2c8655b173e39De5F) | [Exact match on Sourcify](https://repo.sourcify.dev/56/0x614612cdEd4964cb4d3f63c2c8655b173e39De5F); source also verified on BscScan |
 
-Mint on the website: https://overlook.loc.cc/mint — or on OpenSea: https://opensea.io/collection/overlook-32532464 (same stage, same terms)
+Mint on the website: https://overlook.loc.cc/mint — or on OpenSea: https://opensea.io/collection/overlook-universe (same stage, same terms)
 
 ## Security
 
